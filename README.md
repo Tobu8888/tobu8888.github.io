@@ -14,5 +14,5 @@ The app opens on Arc mainnet and can switch to Arc testnet.
 
 Source, deployment scripts and notes: https://github.com/Tobu8888/ARC-one
 
-This copy is the built output taken from the Arc Studio deployment, with asset
-paths made relative so the page also works when served from a subdirectory.
+This copy is built from commit `587b5a1` of that repository, with asset paths
+made relative so the page also works when served from a subdirectory.
